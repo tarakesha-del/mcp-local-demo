@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "local-task-writer": {
+      "command": "node",
+      "args": ["local-task-writer.mjs"]
+    }
+  }
+}
